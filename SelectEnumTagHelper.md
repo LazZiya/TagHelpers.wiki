@@ -29,7 +29,8 @@ If we have an enum for weekdays as below :
 IViewLocalizer must be injected to the view in advance:
 
 `@using Microsoft.AspNetCore.Mvc.Localization`
-`@inject IViewLocalizer Localizer``
+
+`@inject IViewLocalizer Localizer`
 
 `<select-enum `
     `enum-type="typeof(WeekDays)" `
