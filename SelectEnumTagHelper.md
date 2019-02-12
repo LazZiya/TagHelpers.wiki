@@ -1,0 +1,46 @@
+# What is it?
+Creates a select list dropdown from Enum, with ability to set selected value and localization support.
+
+## Sample usage:
+If we have an enum for weekdays as below : 
+
+`public enum WeekDays { MON, TUS, WED, THU, FRI, SAT, SUN }`
+
+**create a select list dropdown :**
+
+`
+<select-enum 
+    enum-type="typeof(WeekDays)" 
+    name="weekDay">
+</select-enum>
+`
+
+**create a select list dropdown with selected value:**
+
+`
+<select-enum 
+    enum-type="typeof(WeekDays)" 
+    selected-value="(int)WeekDays.Friday" 
+    name="weekDay">
+</select-enum>
+`
+
+**create a select list dropdown with selected value and localized display names:**
+IViewLocalizer must be injected to the view in advance:
+
+`@using Microsoft.AspNetCore.Mvc.Localization`
+`@inject IViewLocalizer Localizer``
+
+`<select-enum `
+    `enum-type="typeof(WeekDays)" `
+    `selected-value="(int)WeekDays.Friday" `
+    `text-localizer-delegate="delegate(string s) { return Localizer[s]; }"`
+    `name="weekDay">`
+`</select-enum>`
+
+
+**DisplayAttribute** 
+SelectEnumTagHelper can read Name value of DisplayAttribute and use it for localization or display.
+
+Documentation : [http://ziyad.info/en/articles/28-Select_Enum_TagHelper](http://ziyad.info/en/articles/28-Select_Enum_TagHelper)
+Live demo : coming soon
