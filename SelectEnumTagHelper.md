@@ -1,6 +1,9 @@
 # What is it?
 Creates a select list dropdown from Enum, with ability to set selected value and localization support.
 
+## Live demo : 
+http://demo.ziyad.info/en/SelectEnum
+
 ## Sample usage:
 If we have an enum for weekdays as below : 
 
@@ -44,4 +47,4 @@ IViewLocalizer must be injected to the view in advance:
 SelectEnumTagHelper can read Name value of DisplayAttribute and use it for localization or display.
 
 Documentation : [http://ziyad.info/en/articles/28-Select_Enum_TagHelper](http://ziyad.info/en/articles/28-Select_Enum_TagHelper)
-Live demo : coming soon
+Live demo : http://demo.ziyad.info/en/SelectEnum
