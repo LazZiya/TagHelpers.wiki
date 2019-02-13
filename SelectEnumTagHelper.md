@@ -35,7 +35,7 @@ IViewLocalizer must be injected to the view in advance:
 `<select-enum `
     `enum-type="typeof(WeekDays)" `
     `selected-value="(int)WeekDays.Friday" `
-    `text-localizer-delegate="delegate(string s) { return Localizer[s]; }"`
+    `text-localizer-delegate="delegate(string s) { return Localizer[s].Value; }"`
     `name="weekDay">`
 `</select-enum>`
 
