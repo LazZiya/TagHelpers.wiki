@@ -5,11 +5,13 @@ Only few parameters are required to fire up the pagination control
 ````
 <paging total-records="Model.TotalRecords"
             page-no="Model.PageNo"
+            query-string-value="@(Request.QueryString.Value)"
             show-prev-next="true">
 </paging>
 ````
+Query string value is necessary if there is multiple search filters in the url.
 
-or maximize the power of your pagination control with more options:
+Full options of pagination control :
 ````
     <paging total-records="Model.TotalRecords"
             page-no="Model.PageNo"
