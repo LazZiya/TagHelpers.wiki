@@ -11,36 +11,38 @@ If we have an enum for weekdays as below :
 
 **create a select list dropdown :**
 
-`
+````razor
 <select-enum 
     enum-type="typeof(WeekDays)" 
     name="weekDay">
 </select-enum>
-`
+````
 
 **create a select list dropdown with selected value:**
 
-`
+````razor
 <select-enum 
     enum-type="typeof(WeekDays)" 
     selected-value="(int)WeekDays.Friday" 
     name="weekDay">
 </select-enum>
-`
+````
 
 **create a select list dropdown with selected value and localized display names:**
 IViewLocalizer must be injected to the view in advance:
 
-`@using Microsoft.AspNetCore.Mvc.Localization`
+````razor
+@using Microsoft.AspNetCore.Mvc.Localization`
 
-`@inject IViewLocalizer Localizer`
+@inject IViewLocalizer Localizer`
 
-`<select-enum `
-    `enum-type="typeof(WeekDays)" `
-    `selected-value="(int)WeekDays.Friday" `
-    `text-localizer-delegate="delegate(string s) { return Localizer[s].Value; }"`
-    `name="weekDay">`
-`</select-enum>`
+<select-enum
+    enum-type="typeof(WeekDays)"
+    selected-value="(int)WeekDays.Friday" 
+    text-localizer-delegate="delegate(string s) { return Localizer[s].Value; }"
+    name="weekDay">
+</select-enum>
+````
 
 
 **DisplayAttribute** 
