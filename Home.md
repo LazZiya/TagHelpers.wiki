@@ -14,7 +14,7 @@ Install-Package LazZiya.TagHelpers -Version 1.0.3
 ````
 
 Then add tag helper to _ViewImports.cshtml:
-````
+````razor
 @addTagHelper *, LazZiya.TagHelpers
 ````
 
