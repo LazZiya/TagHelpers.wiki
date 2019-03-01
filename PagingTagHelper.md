@@ -2,7 +2,7 @@
 
 Only few parameters are required to fire up the pagination control
 
-````
+````razor
 <paging total-records="Model.TotalRecords"
             page-no="Model.PageNo"
             query-string-value="@(Request.QueryString.Value)"
@@ -12,7 +12,7 @@ Only few parameters are required to fire up the pagination control
 Query string value is necessary if there is multiple search filters in the url.
 
 Full options of pagination control :
-````
+````razor
     <paging total-records="Model.TotalRecords"
             page-no="Model.PageNo"
             page-size="Model.PageSize"
@@ -59,7 +59,7 @@ Full options of pagination control :
 Keep your html code clean by moving all optional settings to appSettings.json, and create different instances for different use cases:
 
 appSettings.json:
-````
+````json
 {
     "lazziya": {
         "pagingTagHelper": {
@@ -94,7 +94,7 @@ appSettings.json:
 }
 ````
 HTML Code:
-````
+````razor
     <!-- custom settings -->
     <paging total-records="Model.TotalRecords" 
             page-no="Model.PageNo" 
