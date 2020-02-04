@@ -4,6 +4,7 @@
 ### PagingTagHelper
 - [Basic Setup](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Basic-Setup)
 - [Options](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Options)
+- [Json Settings](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Json-Settings)
 - [Ajax Support](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Ajax-Support)
 
 ### AlertTagHelper
