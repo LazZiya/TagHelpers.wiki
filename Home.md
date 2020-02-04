@@ -1,14 +1,16 @@
-# What is it?
+# LazZiya.TagHelpers
+
+## What is it?
 A collection of useful TagHelpers for any ASP.NET Core project.
 
 ## Installation :
 
-install via nuget package manager:
+Install via nuget package manager:
 ````
 Install-Package LazZiya.TagHelpers
 ````
 
-Then add tag helper to _ViewImports.cshtml:
+Then add to _ViewImports.cshtml:
 ````razor
 @addTagHelper *, LazZiya.TagHelpers
 ````
