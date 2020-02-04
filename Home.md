@@ -21,5 +21,5 @@ Then add tag helper to _ViewImports.cshtml:
 ## Project site:
 http://ziyad.info/en/articles/27-LazZiya_TagHelpers
 
-## Live demo:
-http://demo.ziyad.info/en/SelectEnum
+## Live demos:
+http://demo.ziyad.info/en/
