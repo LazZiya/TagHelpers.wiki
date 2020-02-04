@@ -15,7 +15,7 @@ Then add tag helper to _ViewImports.cshtml:
 
 ## Contents
 - PagingTagHelper
-- AlertsTagHelper
+- AlertTagHelper
 - SelectEnumTagHelper
 
 ### PagingTagHelper :
