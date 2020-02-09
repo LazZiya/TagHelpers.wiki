@@ -11,3 +11,7 @@
 ### AlertTagHelper
 - [Front-end Alerts](https://github.com/LazZiya/TagHelpers/wiki/AlertsTagHelper---Front-end-Alerts)
 - [Back-end Alerts](https://github.com/LazZiya/TagHelpers/wiki/AlertsTagHelper---Back-end-Alerts)
+
+### LanguageNavTagHelper
+- [Basic Setup](https://github.com/LazZiya/TagHelpers/wiki/LanguageNavTagHelper-Basic-Setup)
+- [Options](https://github.com/LazZiya/TagHelpers/wiki/LanguageNavTagHelper-Options)
