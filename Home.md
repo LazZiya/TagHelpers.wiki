@@ -18,7 +18,7 @@ Then add to _ViewImports.cshtml:
 ## Contents
 - PagingTagHelper
 - AlertTagHelper
-- SelectEnumTagHelper
+- LanguageNavTagHelper
 
 ### PagingTagHelper :
 Create a pagination control _styled with bootstrap 4.x_ using simple html tag.
