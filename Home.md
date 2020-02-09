@@ -21,7 +21,8 @@ Then add to _ViewImports.cshtml:
 - SelectEnumTagHelper
 
 ### PagingTagHelper :
-Create a pagination control _styled with bootstrap 4.x_ using simple html tag
+Create a pagination control _styled with bootstrap 4.x_ using simple html tag.
+
 ````html
 <paging page-no="Model.PageNo" 
         page-size="Model.PageSize"
@@ -30,26 +31,18 @@ Create a pagination control _styled with bootstrap 4.x_ using simple html tag
 ````
 
 ### AlertTagHelper :
-Create bootstrap alerts using very simple html tag :
+Create bootstrap alerts using very simple html tag.
+
 ````html
 <alert-success>
     My alert text ...
 </alert>
 ````
+### LanguageNavTagHelper :
+Create a language dropdown navigation for websites. Languages will be coleted autoamtically from supported cultures list.
 
-### SelectEnumTagHelper :
-Create a dropdown menu from enum with localization support :
-
-````cs
-// Sample enum
-public enum WeekDays { MON, TUE, WED, THU, FRI, SAT, SUN }
-````
-sample usage:
 ````html
-<select-enum enum-type="typeof(WeekDays)"
-    name="weekDay"
-    selected-value="(int)WeekDays.FRI">
-</select-enum>
+<language-nav></language-nav>
 ````
 
 ## Live demos:
