@@ -39,7 +39,7 @@ Create bootstrap alerts using very simple html tag.
 </alert>
 ````
 ### LanguageNavTagHelper :
-Create a language dropdown navigation for websites. Languages will be coleted autoamtically from supported cultures list.
+Create a language dropdown navigation for websites. Supported cultures will be used to create the navigation items.
 
 ````html
 <language-nav></language-nav>
