@@ -16,12 +16,12 @@ Then add to _ViewImports.cshtml:
 ````
 
 ## Contents
-- PagingTagHelper
-- AlertTagHelper
-- LanguageNavTagHelper
-- LocalizationValidationScriptsTagHelper
+- Paging TagHelper
+- Alert TagHelper
+- LanguageNav TagHelper
+- Localization Validation Scripts TagHelper
 
-### PagingTagHelper :
+### Paging TagHelper
 Create a pagination control _styled with bootstrap 4.x_ using simple html tag.
 
 ````html
@@ -31,7 +31,7 @@ Create a pagination control _styled with bootstrap 4.x_ using simple html tag.
 </paging>
 ````
 
-### AlertTagHelper :
+### Alert TagHelper 
 Create bootstrap alerts using very simple html tag.
 
 ````html
@@ -39,14 +39,14 @@ Create bootstrap alerts using very simple html tag.
     My alert text ...
 </alert>
 ````
-### LanguageNavTagHelper :
+### Language Navigation TagHelper :
 Create a language dropdown navigation for websites. Supported cultures will be used to create the navigation items.
 
 ````html
 <language-nav></language-nav>
 ````
 
-### - LocalizationValidationScriptsTagHelper :
+### Localization Validation Scripts TagHelper :
 Add all client side scripts that are required for validating localized inputs like decimal numbers, dates, ..etc.
 ````html
 <localization-validation-scripts></localization-validation-scripts>
