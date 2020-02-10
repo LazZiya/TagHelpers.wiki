@@ -1,21 +1,21 @@
 - [Home](https://github.com/LazZiya/TagHelpers/wiki)
 - [Release Notes](https://github.com/LazZiya/TagHelpers/releases)
 
-### PagingTagHelper
+### Paging TagHelper
 - [Basic Setup](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Basic-Setup)
 - [Options](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Options)
 - [Json Settings](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Json-Settings)
 - [Ajax Support](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Ajax-Support)
 - [Number Formats](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Number-Formats)
 
-### AlertTagHelper
+### Alert TagHelper
 - [Front-end Alerts](https://github.com/LazZiya/TagHelpers/wiki/AlertsTagHelper---Front-end-Alerts)
 - [Back-end Alerts](https://github.com/LazZiya/TagHelpers/wiki/AlertsTagHelper---Back-end-Alerts)
 
-### LanguageNavTagHelper
+### Language Navigation
 - [Basic Setup](https://github.com/LazZiya/TagHelpers/wiki/LanguageNavTagHelper-Basic-Setup)
 - [Options](https://github.com/LazZiya/TagHelpers/wiki/LanguageNavTagHelper-Options)
 - [Culture Cookie](https://github.com/LazZiya/TagHelpers/wiki/LanguageNavTagHelper-Set-Culture-Cookie)
 
-### LocalizationValidationScripts
+### Validation Scripts
 - [Setup](https://github.com/LazZiya/TagHelpers/wiki/LocalizationValidationScriptsTagHelper-Setup)
