@@ -19,6 +19,7 @@ Then add to _ViewImports.cshtml:
 - PagingTagHelper
 - AlertTagHelper
 - LanguageNavTagHelper
+- LocalizationValidationScriptsTagHelper
 
 ### PagingTagHelper :
 Create a pagination control _styled with bootstrap 4.x_ using simple html tag.
@@ -43,6 +44,12 @@ Create a language dropdown navigation for websites. Supported cultures will be u
 
 ````html
 <language-nav></language-nav>
+````
+
+### - LocalizationValidationScriptsTagHelper :
+Add all client side scripts that are required for validating localized inputs like decimal numbers, dates, ..etc.
+````html
+<localization-validation-scripts></localization-validation-scripts>
 ````
 
 ## Live demos:
