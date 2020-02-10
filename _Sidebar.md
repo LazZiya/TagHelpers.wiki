@@ -15,3 +15,7 @@
 ### LanguageNavTagHelper
 - [Basic Setup](https://github.com/LazZiya/TagHelpers/wiki/LanguageNavTagHelper-Basic-Setup)
 - [Options](https://github.com/LazZiya/TagHelpers/wiki/LanguageNavTagHelper-Options)
+- [Culture Cookie](https://github.com/LazZiya/TagHelpers/wiki/LanguageNavTagHelper-Set-Culture-Cookie)
+
+### LocalizationValidationScripts
+- [Setup](https://github.com/LazZiya/TagHelpers/wiki/LocalizationValidationScriptsTagHelper-Setup)
