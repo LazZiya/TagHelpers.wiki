@@ -1,10 +1,5 @@
 To easily create a language navigation dropdown for changing the culture you can use [`LanguageNavTagHelper`][1].
 
-Install [`LazZiya.TagHelpers`][2] from nuget:
-````
-Install-Package LazZiya.TagHelpers
-````
-
 Add the taghelpers to `_ViewImports.cshtml` :
 ````html
 @addTagHelper *, LazZiya.TagHelpers
