@@ -3,7 +3,7 @@
 
 ### Paging TagHelper
 - [Basic Setup](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Basic-Setup)
-- [Options](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Options)
+- [Options](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Attributes)
 - [Json Settings](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Json-Settings)
 - [Ajax Support](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Ajax-Support)
 - [Number Formats](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Number-Formats)
