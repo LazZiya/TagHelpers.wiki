@@ -22,13 +22,13 @@ Before we add ajax attributes to the paging control, we have to do some infrastr
     </thead>
 
     <tbody>
-        @if(TotalRecords == 0)
+        @if(Model.TotalRecords == 0)
         {
             <td colspan="2">No records!</td>    
         }
         else
         {
-            foreach(var item in Items)
+            foreach(var item in Model.Items)
             {
                 <td>@item.ID</td>
                 <td>@item.Name</td>
