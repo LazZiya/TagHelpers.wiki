@@ -1,3 +1,13 @@
+## Quick navigation
+- [Required attrbites](#required-attributes)
+- [Optional attributes](#optional-attributes)
+  - [General settings attributes](#general-settings)
+  - [Query string attributes](#query-string-attributes)
+  - [Display attributes](#display-attributes)
+  - [Text attributes](#text-attributes)
+  - [Texts for screen readers](#texts-for-screen-readers)
+  - [Styling attributes](#styling-attributes)
+
 ## Required attributes
 
 | Html attribute name | Json attribute | Value type | Default value | Description |
@@ -8,7 +18,7 @@
 
 ## Optional attributes
 
-### Miscellaneous
+### General settings attributes
 Attributes for general settings
 | Html attribute name | Json attribute | Value type | Default value | Description |
 |:---|:---|:---|:---|:---|
@@ -16,7 +26,7 @@ Attributes for general settings
 | `gap-size` | yes | `int` | `3` | The amount of pages to start displaying dots at the beginning or end of paging control. e.g. For beginning dots: 1 ... 12 13 [14] 15 16 |
 | `page-size-dropdown-items` | yes | `string` | `10-25-50` | Numbers to display in the dropdown for selecting page size |
 | `settings-json` | - | `string` | `default` | Default name of json settings group name |
-|<img width="430"/>|<img width="150"/>|<img width="150"/>|<img width="200"/>|<img />|
+|<img width="430"/>|<img width="150"/>|<img width="150"/>|<img width="200"/>| [Goto top](#quick-navigation) |
 
 ### Query string attributes
 Attributes to set the query string key names for page number and page size parameters.
@@ -24,7 +34,7 @@ Attributes to set the query string key names for page number and page size param
 |:---|:---|:---|:---|:---|
 | `query-string-key-page-no` | yes | `string` | `P` | Query string key name of page number |
 | `query-string-key-page-size` | yes | `string` | `S` | Query string key name of page size |
-|<img width="250"/>|<img width="50"/>|<img width="50"/>|<img width="50"/>|<img />|
+|<img width="250"/>|<img width="50"/>|<img width="50"/>|<img width="50"/>| [Goto top](#quick-navigation) |
 
 ### Display attributes
 Attributes to show/hide specific controls of the paging taghelper.
@@ -37,7 +47,7 @@ Attributes to show/hide specific controls of the paging taghelper.
 | `show-total-records` | yes | `bool` | `true` | show/hide total records count badge |
 | `show-last-numbered-page` | yes | `bool` | `true` | show/hide last numbered page when the total pages count is larger than the displayed pages count. e.g. 1 2 3 4 ... 100 |
 | `show-first-numbered-page` | yes | `bool` | `true` | show/hide first numbered page when the current page is larger than the displayed pages count. e.g. 1 ... 12 13 14 [15] 16 17 18 |
-|<img width="350"/>|<img width="50"/>|<img width="50"/>|<img width="50"/>|<img />|
+|<img width="350"/>|<img width="50"/>|<img width="50"/>|<img width="50"/>| [Goto top](#quick-navigation) |
 
 ### Text attributes
 Attributes to set the texts of the buttons and labels.
@@ -51,7 +61,7 @@ Attributes to set the texts of the buttons and labels.
 | `text-total-pages` | yes | `string` | `pages` | Text for total pages badge e.g. 100 pages |
 | `text-total-records` | yes | `string` | `records` | Text for total records badge e.g. 1000 records |
 | [`number-format`][1] | yes | `string` | `default` | See [Number format][1] for more details. |
-|<img width="300"/>|<img width="50"/>|<img width="50"/>|<img width="50"/>|<img />|
+|<img width="300"/>|<img width="50"/>|<img width="50"/>|<img width="50"/>| [Goto top](#quick-navigation) |
 
 ### Texts for screen readers
 Attributes for screen readers.
@@ -61,9 +71,9 @@ Attributes for screen readers.
 | `sr-text-last` | yes | `string` | `Last` | Screen reader text for goto last record button |
 | `sr-text-previous` | yes | `string` | `Previous` | Screen reader text for goto previous record button |
 | `sr-text-next` | yes | `string` | `Next` | Screen reader text for goto next record button |
-|<img width="200"/>|<img width="50"/>|<img width="50"/>|<img width="50"/>|<img />|
+|<img width="200"/>|<img width="50"/>|<img width="50"/>|<img width="50"/>| [Goto top](#quick-navigation) |
 
-### Styling
+### Styling attributes
 Attributes to set class names for the html parts of the paging controls.
 | Html attribute name | Json attribute | Value type | Default value | Description |
 |:---|:---|:---|:---|:---|
@@ -76,7 +86,7 @@ Attributes to set class names for the html parts of the paging controls.
 | `class-total-pages` | yes | `string` | `badge badge-secondary` | Class name for the total pages info badge |
 | `class-total-records` | yes | `string` | `badge badge-info` | Class name for the total records info badge |
 | `class-disabled-jumping-buttons` | yes | `string` | `disabled` | Class name for the navigation buttons e.g. goto first/last/prev/next buttons while they are disabled. |
-|<img width="450"/>|<img width="50"/>|<img width="50"/>|<img width="350"/>|<img />|
+|<img width="450"/>|<img width="50"/>|<img width="50"/>|<img width="350"/>| [Goto top](#quick-navigation) |
 
 `PagingTagHelper` will render a bootstrap styled paging control. By default it is like below:
 
