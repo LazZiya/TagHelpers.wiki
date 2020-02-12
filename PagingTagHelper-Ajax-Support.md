@@ -41,11 +41,11 @@ Before we add ajax attributes to the paging control, we have to do some infrastr
             <td colspan="2">
                 <!-- paging control -->
                 <paging page-no="Model.PageNo"
-                    page-size="Model.PageSize"
-                    total-records="Model.TotalRecords"
-                    ajax="true"
-                    ajax-update="#items"
-                    ajax-url="?/handler=ItemsList">
+                        page-size="Model.PageSize"
+                        total-records="Model.TotalRecords"
+                        ajax="true"
+                        ajax-update="#items"
+                        ajax-url="?/handler=ItemsList">
                 </paging>
             </td>
         </tr>
