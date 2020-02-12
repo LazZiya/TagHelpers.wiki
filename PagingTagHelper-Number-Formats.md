@@ -51,7 +51,7 @@ All available number formats with `NumberFormats` class:
 ````cs
 Default     // system default
 Hex         // 0 .. 9 A .. F
-Roman       // I II III IV ... C̅M̅ M̅
+Roman       //   I II III IV ... C̅M̅ M̅
 Arabic      // 0 1 2 3 4 5 6 7 8 9
 Hindi       // ٩ ٨ ٧ ٦ ٥ ٤ ٣ ٢ ١ ٠
 Brah        // 𑁦 𑁧 𑁨 𑁩 𑁪 𑁫 𑁬 𑁭 𑁮 𑁯
