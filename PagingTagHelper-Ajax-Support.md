@@ -8,19 +8,49 @@ Before we add ajax attributes to the paging control, we have to do some infrastr
 
 1- Create a partial view to render the items list with the paging control. For example `_itemsList.cshtml`
 
-````html
-@model IndexModel
+````razor
 <!-- _itemsListPartial.cshtml -->
-<table class="table table-stripped>
-</table>
 
-<paging page-no="Model.PageNo"
-        page-size="Model.PageSize"
-        total-records="Model.TotalRecords"
-        ajax="true"
-        ajax-update="#items"
-        ajax-url="?/handler=GetItems">
-</paging>
+@model IndexModel
+
+<table class="table table-stripped>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @if(TotalRecords == 0)
+        {
+            <td colspan="2">No records!</td>    
+        }
+        else
+        {
+            foreach(var item in Items)
+            {
+                <td>@item.ID</td>
+                <td>@item.Name</td>
+            }
+        }
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td colspan="2">
+                <!-- paging control -->
+                <paging page-no="Model.PageNo"
+                    page-size="Model.PageSize"
+                    total-records="Model.TotalRecords"
+                    ajax="true"
+                    ajax-update="#items"
+                    ajax-url="?/handler=ItemsList">
+                </paging>
+            </td>
+        </tr>
+    </tfoot>
+</table>
 ````
 
 2- Add the target div to be updated to the page e.g. `Index.cshtml`, and put the partial view inside it _required for the initial request_:
