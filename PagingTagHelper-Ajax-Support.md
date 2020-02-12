@@ -1,5 +1,3 @@
-## THIS PAGE IS STILL NOT FINISHED!!!
-
 > Starting from `LazZiya.TagHelpers v4.0` ajax support is included with `PagingTagHelper`.
 
 ### Requirements
