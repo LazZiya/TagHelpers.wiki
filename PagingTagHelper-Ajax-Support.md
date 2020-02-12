@@ -1,24 +1,41 @@
+# Paging with Ajax support
+
 > Starting from `LazZiya.TagHelpers v4.0` ajax support is included with `PagingTagHelper`.
 
-### Requirements
+## Quick navigation
+- [Required attributes](#required-attributes)
+- [Optional attributes](#optional-attributes)
+- [Ajax Requirements](#requirements)
+- [Basic sample](#basic-sample)
+
+### Required attributes
+| Html attribute name | Json attribute | Value type | Default value | Description |
+|:---|:---|:---|:---|:---|
+| `ajax` | - | `bool` | `false` | Enable/disable ajax support |
+| `ajax-update` | - | `string` |   | The ID of the DOM element to update by using the response from the server. |
+| `ajax-url` | - | `string` |   | The URL to make the request to. |
+| | | | | [Goto top](#quick-navigation) |
+
+### Optional attributes
+| Html attribute name | Json attribute | Value type | Default value | Description |
+|:---|:---|:---|:---|:---|
+| `ajax-loading` | - | `string` | `#loading-spinner` | The id attribute of an HTML element that is displayed while the Ajax function is loading. `PagingTagHelper` will create one by default. |
+| `ajax-loading-duration` | - | `int` | `0` | A value, in milliseconds, that controls the duration of the animation when showing or hiding the loading element. |
+| `ajax-mode` | - | `string` | `replace` | The mode that specifies how to insert the response into the target DOM element. Valid values are `before`, `after` and `replace`. Currently only `replace` mode provides the best functionality. |
+| `ajax-confirm` | - | `string` |   | The message to display in a confirmation window before a request is submitted. |
+| `ajax-begin` | - | `string` |   | The name of the JavaScript function to call immediately before the page is updated. |
+| `ajax-complete` | - | `string` |   | The JavaScript function to call when response data has been instantiated but before 
+| `ajax-success` | - | `string` |   | The JavaScript function to call after the page is successfully updated. |
+| `ajax-failure` | - | `string` |   | The JavaScript function to call if the page update fails. |
+| <img width="450" /> | | | | [Goto top](#quick-navigation) |
+
+
+### Ajax Requirements
 
 In order to have a paging control with ajax support, we must provide:
 - A partial view for the items including the paging control
 - A handler to process ajax call
 - A div with specified id in and reference to ajax scripts in the main page 
-
-### Ajax attributes for paging control
-All ajax attributes are defined with `ajax-*` in the paging control
-
-````html
-<paging page-no="Model.PageNo"
-        page-size="Model.PageSize"
-        total-records="Model.TotalRecords"
-        ajax="true"
-        ajax-update="#items"
-        ajax-url="/?handler=ItemsList">
-</paging>
-````
 
 ### Basic sample
 
