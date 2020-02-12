@@ -1,3 +1,4 @@
+### Changing numbers format
 Paging taghelper provides a handy feature to display numbers in different formats (Arabic, Hindi, Roman, Hex, ...etc.)
 
 Just provide the relevant format to the taghelper. For example to use `Hex` numbers:
@@ -30,6 +31,7 @@ Output:
 
 _image_
 
+### Custom number format
 You may specify a custom number format by passing a string list delimited by space char, each char represents a number by order
 ````html
 <paging page-no="Model.PageNo"
@@ -44,7 +46,7 @@ Output:
 
 _image_
 
-
+### Built-in number formats
 All available number formats with `NumberFormats` class:
 ````cs
 Default     // system default
