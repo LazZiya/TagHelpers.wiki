@@ -2,7 +2,27 @@
 
 > Starting from `LazZiya.TagHelpers v4.0` ajax support is included with `PagingTagHelper`.
 
-### Setting up the infrastructure
+### Requirements
+
+In order to have a paging control with ajax support, we must provide:
+- A partial view for the items including the paging control
+- A handler to process ajax call
+- A div with specified id in and reference to ajax scripts in the main page 
+
+### Ajax attributes for paging control
+All ajax attributes are defined with `ajax-*` in the paging control
+
+````html
+<paging page-no="Model.PageNo"
+        page-size="Model.PageSize"
+        total-records="Model.TotalRecords"
+        ajax="true"
+        ajax-update="#items"
+        ajax-url="/?handler=ItemsList">
+</paging>
+````
+
+### Basic sample
 
 Before we add ajax attributes to the paging control, we have to do some infrastructure setup to add ajax support to the page.
 
