@@ -1,132 +1,89 @@
-### Json Settings
+## THIS PAGE IS STILL NOT FINISHED!!!
 
-All settings of `PagingTagHelper` can be done via `appSettings.json`. This settings can be applied to all paging controls or specific ones. This provides a flexibility in controlling the paging controls and offers a clean html on the other hand.
+> Starting from `LazZiya.TagHelpers v4.0` ajax support is included with `PagingTagHelper`.
 
-Sample Json settings for `PagingTagHelper`
-````json
-{
-    "lazziya": {
-        "pagingTagHelper": {
-            "default": {
-                "show-first-last": true,
-                "show-prev-next": true,
-                "show-page-size-nav": true,
-                "show-total-pages": true,
-                "show-total-records": true,
-            }
-        }
-    }
-}
-````
-### Default Setting Group
+### Setting up the infrastructure
 
-If the name of the settings group is `default` it will be applied to all paging controls unless a different settings name is specified in the paging control.
+Before we add ajax attributes to the paging control, we have to do some infrastructure setup to add ajax support to the page.
 
-For example, below paging controls both will use the `default` settings from json:
-````cs
-<paging page-no="Model.PageNo"
-        page-size="Model.PageSize"
-        total-records="Model.TotalRecords">
-</paging>
+1- Create a partial view to render the items list with the paging control. For example `_itemsList.cshtml`
+
+````html
+@model IndexModel
+<!-- _itemsListPartial.cshtml -->
+<table class="table table-stripped>
+</table>
 
 <paging page-no="Model.PageNo"
         page-size="Model.PageSize"
         total-records="Model.TotalRecords"
-        json-settings="default">
+        ajax="true"
+        ajax-update="#items"
+        ajax-url="?/handler=GetItems">
 </paging>
 ````
 
-### Multiple Setting Groups
+2- Add the target div to be updated to the page e.g. `Index.cshtml`, and put the partial view inside it _required for the initial request_:
 
-It is possible to specify different settings groups for different paging controls. For example below we defined two settings `basic` and `custom`:
-````json
+````html
+<!-- Index.cshtml -->
+
+<div id="items">
+    <partial name="_itemsListPartial.cshtml" />
+</div>
+````
+
+3- Add ajax scripts
+
+````html
+@section Scripts
 {
-    "lazziya": {
-        "pagingTagHelper": {
-            "basic": {
-                "show-first-last": true,
-                "max-displayed-pages": 7,
-                "class-active-page": "disabled"
-            },
-            "custom": {
-                "show-first-last": true,
-                "show-prev-next": true,
-                "show-first-numbered-page": true,
-                "show-last-numbered-page": true,
-                "max-displayed-pages": 2,
-                "text-first": "go first",
-                "text-last": "go last",
-                "text-previous": "one step back",
-                "text-next": "one step forward",
-                "class-paging-control": "pagination pagination-lg"
-            }
-        }
-    }
+    <script .../>
 }
 ````
 
-And the relevant paging controls:
-````html
-<!-- basic settings -->
-<paging page-no="Model.PageNo"
-        page-size="Model.PageSize"
-        total-records="Model.TotalRecords"  
-        settings-json="basic">
-</paging>
 
-<!-- custom settings -->
-<paging page-no="Model.PageNo"
-        page-size="Model.PageSize"
-        total-records="Model.TotalRecords"  
-        settings-json="custom">
-</paging>
-````
+4- Create the handler that will process the ajax request in `Index.cshtml.cs`
 
-### All Default Settings
-
-> Notice: Paging control is configured to use the default settings even if it not defined in `appSettings.json`, so it is not necessary to use json for the default settings.
-
-All json settings with default values in one shot:
-````json
+````cs
+public IndexModel : PageModel
 {
-    "lazziya": {
-        "pagingTagHelper": {
-            "default": {
-                "number-system": "default",
-                "max-displayed-pages": 10,
-                "gap-size": 3,
-                "page-size-dropdown-items": "10-25-50",
-                "query-string-key-page-no": "p",
-                "query-string-key-page-size": "s",
-                "show-first-last": true,
-                "show-prev-next": true,
-                "show-page-size-nav": true,
-                "show-total-pages": true,
-                "show-total-records": true,
-                "show-first-numbered-page": true,
-                "show-last-numbered-page": true,
-                "text-page-size": "",
-                "text-first": "«",
-                "text-last": "»",
-                "text-previous": "‹",
-                "text-next": "›",
-                "text-total-pages": "pages",
-                "text-total-records": "records",
-                "sr-text-first": "First",
-                "sr-text-last": "Last",
-                "sr-text-previous": "Previous",
-                "sr-text-next": "Next",
-                "class": "row",
-                "class-info-div": "col-1",
-                "class-page-size-div": "col-1",
-                "class-paging-control-div": "col-10",
-                "class-paging-control": "pagination",
-                "class-active-page": "active",
-                "class-disabled-jumping-button": "disabled",
-                "class-total-pages": "badge badge-secondary",
-                "class-total-records": "badge badge-info"
-            }
-        }
+    // Page number
+    [BindPropery(SupportsGet = true)]
+    public int P { get; set; } = 1;
+
+    // Page size
+    [BindPropery(SupportsGet = true)]
+    public int S { get; set; } = 10;
+
+    // Total records
+    public int TotalRecords { get; set; } = 0;
+
+    public ICollection<Item> Items { get; set; }
+
+    private readonly AppContext _context;
+    public IndexModel(AppContext context)
+    {
+        _context = context;
+    }
+
+    public void OnGet()
+    {
+        ItemsList();
+    }
+
+    public IActionResult OnGetItemsList()
+    {
+        TotalRecords = _context.Set<Item>().AsNoTracking().Count();
+
+        Items = _context.Set<Item>().AsNoTracking()
+                        .OrderBy(x => x.Name)
+                        .Skip((P-1)*S)
+                        .Take(S)
+                        .ToList();
+
+        ViewBag = this.ViewBag...
+        return ....
     }
 }
 ````
