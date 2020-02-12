@@ -1,7 +1,7 @@
 ## Quick navigation
 - [Required attrbites](#required-attributes)
 - [Optional attributes](#optional-attributes)
-  - [General settings attributes](#general-settings)
+  - [General settings attributes](#general-settings-attributes)
   - [Query string attributes](#query-string-attributes)
   - [Display attributes](#display-attributes)
   - [Text attributes](#text-attributes)
