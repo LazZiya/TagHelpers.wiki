@@ -1,5 +1,5 @@
 ## Quick navigation
-- [Required attrbites](#required-attributes)
+- [Required attributes](#required-attributes)
 - [Optional attributes](#optional-attributes)
   - [General settings attributes](#general-settings-attributes)
   - [Query string attributes](#query-string-attributes)
