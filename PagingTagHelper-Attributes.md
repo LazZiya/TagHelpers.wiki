@@ -46,8 +46,7 @@ Attributes to show/hide specific controls of the paging taghelper.
 | `show-PrevNext` | yes | `bool` | `true` | show/hide "goto previous/next record" navigation buttons  |
 | `show-total-pages` | yes | `bool` | `true` | show/hide total pages count badge |
 | `show-total-records` | yes | `bool` | `true` | show/hide total records count badge |
-| `show-last-numbered-page` | yes | `bool` | `true` | show/hide last numbered page when the total pages count is larger than the displayed pages count. e.g. 1 2 3 4 ... 100 |
-| `show-first-numbered-page` | yes | `bool` | `true` | show/hide first numbered page when the current page is larger than the displayed pages count. e.g. 1 ... 12 13 14 [15] 16 17 18 |
+| `show-gap` | yes | `bool` | `true` | Show a three dots after first page or before last page when there is a gap in pages at the beginnig or end. e.g. 1 ... 12 13 14 [15] 16 17 18 ... 100 |
 |<img width="350"/>|<img width="50"/>|<img width="50"/>|<img width="50"/>| [Goto top](#quick-navigation) |
 
 ### Text attributes
