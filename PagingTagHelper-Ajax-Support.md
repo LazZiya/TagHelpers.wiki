@@ -41,7 +41,62 @@ In order to have a paging control with ajax support, we must provide:
 
 Before we add ajax attributes to the paging control, we have to do some infrastructure setup to add ajax support to the page.
 
-1- Create a partial view to render the items list with the paging control. For example `_itemsList.cshtml`
+1- Create the handler that will process the ajax request in `Index.cshtml.cs`
+
+````cs
+public IndexModel : PageModel
+{
+    // Page number
+    [BindPropery(SupportsGet = true)]
+    public int P { get; set; } = 1;
+
+    // Page size
+    [BindPropery(SupportsGet = true)]
+    public int S { get; set; } = 10;
+
+    // Total records
+    public int TotalRecords { get; set; } = 0;
+
+    public ICollection<Item> Items { get; set; }
+
+    private readonly AppContext _context;
+    public IndexModel(AppContext context)
+    {
+        _context = context;
+    }
+
+    public void OnGet()
+    {
+        (TotalRecords, Items) = GetData();
+    }
+
+    public IActionResult OnGetItemsList()
+    {
+        (TotalRecords, Items) = GetData();
+
+        return new PartialViewResult()
+        {
+            ViewName = "_itemsListPartial",
+            ViewData = this.ViewData
+        };
+    }
+
+    public (int total, int items) GetData()
+    {
+        total = _context.Set<Item>().AsNoTracking().Count();
+
+        items = _context.Set<Item>().AsNoTracking()
+                        .OrderBy(x => x.Name)
+                        .Skip((P-1)*S)
+                        .Take(S)
+                        .ToList();
+
+        return (total, items);
+    }
+}
+````
+
+2- Create a partial view to render the items list with the paging control. For example `_itemsList.cshtml`
 
 ````razor
 <!-- _itemsListPartial.cshtml -->
@@ -75,12 +130,12 @@ Before we add ajax attributes to the paging control, we have to do some infrastr
         <tr>
             <td colspan="2">
                 <!-- paging control -->
-                <paging page-no="Model.PageNo"
-                        page-size="Model.PageSize"
+                <paging page-no="Model.P"
+                        page-size="Model.S"
                         total-records="Model.TotalRecords"
                         ajax="true"
                         ajax-update="#items"
-                        ajax-url="?/handler=ItemsList">
+                        ajax-url="?handler=ItemsList">
                 </paging>
             </td>
         </tr>
@@ -88,7 +143,7 @@ Before we add ajax attributes to the paging control, we have to do some infrastr
 </table>
 ````
 
-2- Add the target div to be updated to the page e.g. `Index.cshtml`, and put the partial view inside it _required for the initial request_:
+3- Add the target div to be updated to the page e.g. `Index.cshtml`, and put the partial view inside it _required for the initial request_:
 
 ````html
 <!-- Index.cshtml -->
@@ -98,57 +153,13 @@ Before we add ajax attributes to the paging control, we have to do some infrastr
 </div>
 ````
 
-3- Add ajax scripts
+Then add ajax scripts
 
 ````html
 @section Scripts
 {
-    <script .../>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-ajax-unobtrusive@3.2.6/dist/jquery.unobtrusive-ajax.min.js"></script>
 }
 ````
 
-
-4- Create the handler that will process the ajax request in `Index.cshtml.cs`
-
-````cs
-public IndexModel : PageModel
-{
-    // Page number
-    [BindPropery(SupportsGet = true)]
-    public int P { get; set; } = 1;
-
-    // Page size
-    [BindPropery(SupportsGet = true)]
-    public int S { get; set; } = 10;
-
-    // Total records
-    public int TotalRecords { get; set; } = 0;
-
-    public ICollection<Item> Items { get; set; }
-
-    private readonly AppContext _context;
-    public IndexModel(AppContext context)
-    {
-        _context = context;
-    }
-
-    public void OnGet()
-    {
-        ItemsList();
-    }
-
-    public IActionResult OnGetItemsList()
-    {
-        TotalRecords = _context.Set<Item>().AsNoTracking().Count();
-
-        Items = _context.Set<Item>().AsNoTracking()
-                        .OrderBy(x => x.Name)
-                        .Skip((P-1)*S)
-                        .Take(S)
-                        .ToList();
-
-        ViewBag = this.ViewBag...
-        return ....
-    }
-}
-````
+See [sample repository](https://github.com/LazZiya/PagingSampleProject) in GitHub.
