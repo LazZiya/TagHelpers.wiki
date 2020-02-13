@@ -14,7 +14,7 @@
 |:---|:---|:---|:---|:---|
 | `page-no` | - | `int` | `1` | Current page number |
 | `page-size` | - | `int` | `10` | How many items to display in one page |
-| `total-pages` | - | `int` | `0` | Total count of all records |
+| `total-records` | - | `int` | `0` | Total count of all records |
 | | | | | [Goto top](#quick-navigation) |
 
 ## Optional attributes
