@@ -79,13 +79,13 @@ Attributes to set class names for the html parts of the paging controls.
 | Html attribute name | Json attribute | Value type | Default value | Description |
 |:---|:---|:---|:---|:---|
 | `class` | yes | `string` | `row` | Class name of the main div |
-| `class-paging-control-div` | yes | `string` | `col-10` | Class name for the paging control div |
-| `class-info-div` | yes | `string` | `col-1` | Class name for the info div |
+| `class-paging-control-div` | yes | `string` | `col` | Class name for the paging control div |
+| `class-info-div` | yes | `string` | `col-2` | Class name for the info div |
 | `class-page-size-div` | yes | `string` | `col-1` | Class name for the page size div |
 | `class-paging-control` | yes | `string` | `pagination` | Class name for the paging control |
 | `class-active-page` | yes | `string` | `active` | Class name for the currently active page |
-| `class-total-pages` | yes | `string` | `badge badge-secondary` | Class name for the total pages info badge |
-| `class-total-records` | yes | `string` | `badge badge-info` | Class name for the total records info badge |
+| `class-total-pages` | yes | `string` | `badge badge-light` | Class name for the total pages info badge |
+| `class-total-records` | yes | `string` | `badge badge-dark` | Class name for the total records info badge |
 | `class-disabled-jumping-buttons` | yes | `string` | `disabled` | Class name for the navigation buttons e.g. goto first/last/prev/next buttons while they are disabled. |
 |<img width="450"/>|<img width="50"/>|<img width="50"/>|<img width="350"/>| [Goto top](#quick-navigation) |
 
@@ -95,18 +95,18 @@ Attributes to set class names for the html parts of the paging controls.
 <!-- main div -->
 <div class="row>
     <!-- paging control div -->
-    <div class="col-10">
+    <div class="col">
         <!-- page numbers unordered list -->
         <ul class="pagination">
         </ul>
     </div>
 
-    <!-- info div (total pages/records) -->
+    <!-- page size div (dropdown nav) -->
     <div class="col-1">
     </div>
 
-    <!-- page size div (dropdown nav) -->
-    <div class="col-1">
+    <!-- info div (total pages/records) -->
+    <div class="col-2">
     </div>
 </div>
 ````
