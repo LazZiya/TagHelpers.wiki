@@ -2,11 +2,11 @@
 - [Release Notes](https://github.com/LazZiya/TagHelpers/releases)
 
 ### Paging TagHelper
-- [Basic Setup](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Basic-Setup)
-- [Attributes](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Attributes)
-- [Json Settings](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Json-Settings)
-- [Ajax Support](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Ajax-Support)
-- [Number Formats](https://github.com/LazZiya/TagHelpers/wiki/PagingTagHelper-Number-Formats)
+- [Basic Setup](https://github.com/LazZiya/TagHelpers/wiki/Paging-TagHelper-Basic-Setup)
+- [Attributes](https://github.com/LazZiya/TagHelpers/wiki/Paging-TagHelper-Attributes)
+- [Json Settings](https://github.com/LazZiya/TagHelpers/wiki/Paging-TagHelper-Json-Settings)
+- [Ajax Support](https://github.com/LazZiya/TagHelpers/wiki/Paging-TagHelper-Ajax-Support)
+- [Number Formats](https://github.com/LazZiya/TagHelpers/wiki/Paging-TagHelper-Number-Formats)
 
 ### Alert TagHelper
 - [Front-end Alerts](https://github.com/LazZiya/TagHelpers/wiki/AlertsTagHelper---Front-end-Alerts)
