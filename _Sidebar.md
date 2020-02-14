@@ -14,7 +14,7 @@
 
 ### Language Navigation
 - [Basic Setup](https://github.com/LazZiya/TagHelpers/wiki/LanguageNavTagHelper-Basic-Setup)
-- [Options](https://github.com/LazZiya/TagHelpers/wiki/LanguageNavTagHelper-Options)
+- [Attributes](https://github.com/LazZiya/TagHelpers/wiki/LanguageNav-TagHelper-Attributes)
 - [Culture Cookie](https://github.com/LazZiya/TagHelpers/wiki/LanguageNavTagHelper-Set-Culture-Cookie)
 
 ### Validation Scripts
