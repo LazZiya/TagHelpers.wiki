@@ -9,13 +9,13 @@
 - [Number Formats](https://github.com/LazZiya/TagHelpers/wiki/Paging-TagHelper-Number-Formats)
 
 ### Alert TagHelper
-- [Front-end Alerts](https://github.com/LazZiya/TagHelpers/wiki/AlertsTagHelper---Front-end-Alerts)
-- [Back-end Alerts](https://github.com/LazZiya/TagHelpers/wiki/AlertsTagHelper---Back-end-Alerts)
+- [Front-end Alerts](https://github.com/LazZiya/TagHelpers/wiki/Alerts-TagHelper---Front-end-Alerts)
+- [Back-end Alerts](https://github.com/LazZiya/TagHelpers/wiki/Alerts-TagHelper---Back-end-Alerts)
 
 ### Language Navigation
-- [Basic Setup](https://github.com/LazZiya/TagHelpers/wiki/LanguageNavTagHelper-Basic-Setup)
+- [Basic Setup](https://github.com/LazZiya/TagHelpers/wiki/LanguageNav-TagHelper-Basic-Setup)
 - [Attributes](https://github.com/LazZiya/TagHelpers/wiki/LanguageNav-TagHelper-Attributes)
-- [Culture Cookie](https://github.com/LazZiya/TagHelpers/wiki/LanguageNavTagHelper-Set-Culture-Cookie)
+- [Culture Cookie](https://github.com/LazZiya/TagHelpers/wiki/LanguageNav-TagHelper-Set-Culture-Cookie)
 
 ### Validation Scripts
 - [Setup](https://github.com/LazZiya/TagHelpers/wiki/LocalizationValidationScriptsTagHelper-Setup)
