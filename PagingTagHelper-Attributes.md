@@ -24,7 +24,6 @@ Attributes for general settings
 | Html attribute name | Json attribute | Value type | Default value | Description |
 |:---|:---|:---|:---|:---|
 | `max-displayed-pages` | yes | `int` | `10` | Total amount of displayed page numbers |
-| `gap-size` | yes | `int` | `3` | The amount of pages to start displaying dots at the beginning or end of paging control. e.g. For beginning dots: 1 ... 12 13 [14] 15 16 |
 | `page-size-dropdown-items` | yes | `string` | `10-25-50` | Numbers to display in the dropdown for selecting page size |
 | `settings-json` | - | `string` | `default` | Default name of json settings group name |
 |<img width="430"/>|<img width="150"/>|<img width="150"/>|<img width="200"/>| [Goto top](#quick-navigation) |
@@ -43,10 +42,10 @@ Attributes to show/hide specific controls of the paging taghelper.
 |:---|:---|:---|:---|:---|
 | `show-page-size-nav` | yes | `bool` | `true` | show/hide page size dropdown list |
 | `show-first-last` | yes | `bool` | `true` | show/hide "goto first/last record" navigation buttons  |
-| `show-PrevNext` | yes | `bool` | `true` | show/hide "goto previous/next record" navigation buttons  |
+| `show-prev-next` | yes | `bool` | `true` | show/hide "goto previous/next record" navigation buttons  |
 | `show-total-pages` | yes | `bool` | `true` | show/hide total pages count badge |
 | `show-total-records` | yes | `bool` | `true` | show/hide total records count badge |
-| `show-gap` | yes | `bool` | `true` | Show a three dots after first page or before last page when there is a gap in pages at the beginnig or end. e.g. 1 ... 12 13 14 [15] 16 17 18 ... 100 |
+| `show-gap` | yes | `bool` | `true` | Show a three dots after first page or before last page when there is a gap in pages at the beginning or end. e.g. 1 ... 12 13 14 [15] 16 17 18 ... 100 |
 |<img width="350"/>|<img width="50"/>|<img width="50"/>|<img width="50"/>| [Goto top](#quick-navigation) |
 
 ### Text attributes
