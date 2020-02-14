@@ -18,4 +18,4 @@
 - [Culture Cookie](https://github.com/LazZiya/TagHelpers/wiki/LanguageNav-TagHelper-Set-Culture-Cookie)
 
 ### Validation Scripts
-- [Setup](https://github.com/LazZiya/TagHelpers/wiki/LocalizationValidationScriptsTagHelper-Setup)
+- [Setup](https://github.com/LazZiya/TagHelpers/wiki/LocalizationValidationScripts-TagHelper-Setup)
