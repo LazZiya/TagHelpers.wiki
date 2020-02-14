@@ -51,8 +51,7 @@ It is possible to specify different settings groups for different paging control
             "custom": {
                 "show-first-last": true,
                 "show-prev-next": true,
-                "show-first-numbered-page": true,
-                "show-last-numbered-page": true,
+                "show-gap": true,
                 "max-displayed-pages": 2,
                 "text-first": "go first",
                 "text-last": "go last",
@@ -94,10 +93,10 @@ All json settings with default values in one shot:
             "default": {
                 "number-system": "default",
                 "max-displayed-pages": 10,
-                "gap-size": 3,
                 "page-size-dropdown-items": "10-25-50",
                 "query-string-key-page-no": "p",
                 "query-string-key-page-size": "s",
+                "show-gap": true,
                 "show-first-last": true,
                 "show-prev-next": true,
                 "show-page-size-nav": true,
@@ -123,8 +122,8 @@ All json settings with default values in one shot:
                 "class-paging-control": "pagination",
                 "class-active-page": "active",
                 "class-disabled-jumping-button": "disabled",
-                "class-total-pages": "badge badge-secondary",
-                "class-total-records": "badge badge-info"
+                "class-total-pages": "badge badge-light",
+                "class-total-records": "badge badge-dark"
             }
         }
     }
