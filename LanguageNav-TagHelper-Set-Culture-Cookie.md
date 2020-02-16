@@ -17,6 +17,10 @@ Set the culture cookie on language change:
 
 Create cookie handler in `Index.cshtml.cs`, both parameters are provided automatically by `language-nav` taghelper
 ````cs
+// Add required namespaces
+using Microsoft.AspNetCode.Localization;
+using Microsft.AspNetCore.Http;
+
 /// <summary>
 /// Set culture cookie value
 /// </summary>
