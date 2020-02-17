@@ -1,6 +1,12 @@
-Add a language navigation that lists all supported languages automatically.
+Adds a language navigation that lists all supported cultures.
 
-### How to use: 
+### Quick Navigation
+- [How to use](#how-to-use)
+- [Redirect to URL](#redirect-to-url)
+- [Show country flags](#show-country-flags)
+- [Set culture cookie](#set-culture-cookie)
+
+### How to use 
 Add `LazZiya.TagHelpers` to __viewImports.cshtml_
 ````razor
 @addTagHelper *, LazZiya.TagHelpers
@@ -16,7 +22,7 @@ Output:
 
 Basically, this is enough to create a language dropdown that is able to switch the culture and set new culture value in the url. But to save the current culture value in a cookie as well, we need two additional steps. See [Culture cookie][1] for further details.
 
-### Change redirect to url
+### Redirect to url
 By default language tag helper will redirect to the home page on culture change. But we can specify different url to redirect to:
 ````html
 <language-nav redirect-to-url="@(Url.Page("/Index", new { culture="{0}" }))">
