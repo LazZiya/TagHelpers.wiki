@@ -9,8 +9,8 @@
 - [Number Formats](https://github.com/LazZiya/TagHelpers/wiki/Paging-TagHelper-Number-Formats)
 
 ### Alert TagHelper
-- [Front-end Alerts](https://github.com/LazZiya/TagHelpers/wiki/Alerts-TagHelper---Front-end-Alerts)
-- [Back-end Alerts](https://github.com/LazZiya/TagHelpers/wiki/Alerts-TagHelper---Back-end-Alerts)
+- [Front-end Alerts](https://github.com/LazZiya/TagHelpers/wiki/Alerts-TagHelper-Front-end-Alerts)
+- [Back-end Alerts](https://github.com/LazZiya/TagHelpers/wiki/Alerts-TagHelper-Back-end-Alerts)
 
 ### Language Navigation
 - [Basic Setup](https://github.com/LazZiya/TagHelpers/wiki/LanguageNav-TagHelper-Basic-Setup)
