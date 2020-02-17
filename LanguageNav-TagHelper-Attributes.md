@@ -7,7 +7,7 @@
 | `language-label` | Enum of type [`LanguageLabel`][1] | `LanguageLabel.EnglishName` | The displayed text for each language in the dropdown. Possible values: `Name`, `DisplayName`, `EnglishName`, `NativeName`, `TwoLetterISOLanguageName` |
 | `redirect-to` | Enum of type [`RedirectTo`][2] | `RedirectTo.SamePage` | On language change specify the place to redirect to. Possible values: `HomePage`, `SamePage`, `SamePageNoQueryString` |
 | `home-page-name` | `string` | `Index` | Default name used for home page. |
-| `render-mode` | Enum of type [`RenderMode`][3] | `RenderMode.Bootstrap` | Render a bootstrap dropdown or a classic `select` dropdown. Possible values: `Bootstrap`, `Classic` |
+| `render-mode` | Enum of type [`RenderMode`][3] | `RenderMode.Bootstrap` | Render a bootstrap dropdown or a classic `<select>` dropdown. Possible values: `Bootstrap`, `Classic`. |
 
 
 [1]:https://github.com/LazZiya/TagHelpers/blob/master/LazZiya.TagHelpers/LanguageNavModels.cs#L6
