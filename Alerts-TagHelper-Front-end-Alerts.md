@@ -48,3 +48,7 @@ It is possible to use html content inside the alert body.
 <alert-light>
 <alert-dark>
 ````
+
+See samples in the [demo page][1].
+
+[1]:http://demo.ziyad.info/en/alerts
