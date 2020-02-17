@@ -29,16 +29,22 @@ By default language tag helper will redirect to the home page on culture change.
 </language-nav>
 ````
 
+The `culture` value must be specified as a placeholder "{0}" in the dictionary of route values, and the tag helper will take care of replacing it with the relevant culture name.
+
 ### Show country flags
 If you have country specific content and not culture specific, it is recommended to use cultures that are specific to that country. 
 
 E.g. if we have our cultures like: "tr-tr", "ar-sy", and "en-us" we can use flags beside each culture name in the dropdown. But if our cultures are not country specific "en", "tr" and "ar" so flags will not shown.
 
 ````html
+<!-- add reference to flag-icon-css -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.4.6/css/flag-icon.min.css" />
+
+<!-- enable flags in language navigation -->
 <language-nav flags="true"></language-nav>
 ````
 
-The `culture` value must be specified as a placeholder "{0}" in the dictionary of route values, and the tag helper will take care of replacing it with the relevant culture name.
+> Flags are svg files that shown with css thanks to [flag-icon-css][3].
 
 ### Set culture cookie
 1- Create the handler that will save the culture value to cookie. E.g. create it under `Index.cshtml.cs`:
@@ -77,3 +83,4 @@ See samples in [demo page][2]
 
 [1]:https://github.com/LazZiya/TagHelpers/wiki/LanguageNav-TagHelper-Set-Culture-Cookie
 [2]:http://demo.ziyad.info/en/LanguageNav
+[3]:https://github.com/lipis/flag-icon-css
