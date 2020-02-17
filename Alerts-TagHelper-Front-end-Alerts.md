@@ -2,9 +2,9 @@
 Create bootstrap 4.x themed alerts with simple html tag.
 
 ````html
-<alert-success>
- This is a success alert from the front end.
-</alert-success>
+<alert-primary>
+ This is a primary alert from the front end.
+</alert-primary>
 ````
 
 Output:
