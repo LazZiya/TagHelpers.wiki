@@ -1,16 +1,3 @@
-To easily create a language navigation dropdown for changing the culture you can use [`LanguageNavTagHelper`][1].
-
-Add the taghelpers to `_ViewImports.cshtml` :
-````html
-@addTagHelper *, LazZiya.TagHelpers
-````
-
-Add the language dropdown to `_Layout.cshtml` or any other place you want:
-````html
-<language-nav></language-nav>
-````
-Basically, this is enough to create a language dropdown that is able to switch the culture and set new culture value in the url. But to save the current culture value in a cookie as well, we need two additional steps.
-
 1- Create the handler that will save the culture value to cookie. E.g. create it under `Index.cshtml.cs`:
 
 ````cs
