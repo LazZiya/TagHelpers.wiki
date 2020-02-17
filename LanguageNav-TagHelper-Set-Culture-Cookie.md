@@ -2,7 +2,7 @@
 
 ````cs
 // Add required namespaces
-using Microsoft.AspNetCode.Localization;
+using Microsoft.AspNetCore.Localization;
 using Microsft.AspNetCore.Http;
 
 /// <summary>
