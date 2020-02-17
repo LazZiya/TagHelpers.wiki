@@ -1,6 +1,6 @@
 Some input fields need to be localized (decimal numbers, dates, ...etc.). But without client side localizing libraries this could make problems with different cultures (e.g. decimal numbers 1.23 and 1,23).
 
-Validating localized input requires a couple of additional scripts _for each culture_ to be included under the form. For more details see [How to install client side validation scripts article][1].
+Validating localized input requires a couple of additional scripts _for each culture_ to be included under the form. For more details see [How to install client side validation scripts article manually][1].
 
 If you had a look at that article you must noticed that there is a lot of work to do! Luckily I've developed another useful tag helper that simplified the issue to single html tag :)
 
@@ -29,9 +29,13 @@ services.AddTransient<ITagHelperComponent, LocalizationValidationScriptsTagHelpe
 }
 ````
 
+That's all we have to do to get fully localized client side input validation. 
+
 The output of this tag helper is **culture aware** validation scripts, that's mean; depending on the current culture the relevant scripts will be loaded by the tag helper. 
 
-> Below code provided just for info. You don't have to write it manually, it will be produced automatically by using [`localization-validation-scripts`] tag helper.
+----
+
+Below code provided just for info. You don't have to write it manually, it will be produced automatically by using [`localization-validation-scripts`] tag helper.
 
 ````html
 <!-- cldr scripts (needed for globalize) -->
