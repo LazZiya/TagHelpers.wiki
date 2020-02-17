@@ -13,9 +13,8 @@
 - [Back-end Alerts](https://github.com/LazZiya/TagHelpers/wiki/Alerts-TagHelper-Back-end-Alerts)
 
 ### Language Navigation
-- [Basic Setup](https://github.com/LazZiya/TagHelpers/wiki/LanguageNav-TagHelper-Basic-Setup)
+- [Setup](https://github.com/LazZiya/TagHelpers/wiki/LanguageNav-TagHelper-Setup)
 - [Attributes](https://github.com/LazZiya/TagHelpers/wiki/LanguageNav-TagHelper-Attributes)
-- [Culture Cookie](https://github.com/LazZiya/TagHelpers/wiki/LanguageNav-TagHelper-Set-Culture-Cookie)
 
 ### Validation Scripts
 - [Setup](https://github.com/LazZiya/TagHelpers/wiki/LocalizationValidationScripts-TagHelper-Setup)
