@@ -3,14 +3,14 @@
 ````cs
 // Add required namespaces
 using Microsoft.AspNetCore.Localization;
-using Microsft.AspNetCore.Http;
+using Microsoft.AspNetCore.Http;
 
 /// <summary>
 /// Set culture cookie value
 /// </summary>
 /// <param name="cltr">Culture name</param>
 /// <param name="returnUrl">The url to return to after setting the cookie</param>
-public IActionResult(string cltr, string returnUrl)
+public IActionResult OnGetSetCultureCookie(string cltr, string returnUrl)
 {
     Response.Cookies.Append(
         CookieRequestCultureProvider.DefaultCookieName,
