@@ -1,3 +1,13 @@
+### Setup
+Install nuget package
+````
+Install-Package LazZiya.TagHelpers
+````
+
+Add taghelpers in __ViewImports.cshtml_
+````razor
+@addTagHelper *, LazZiya.TagHelpers
+````
 ### Basic usage
 Create bootstrap 4.x themed alerts with simple html tag.
 
