@@ -102,8 +102,6 @@ All json settings with default values in one shot:
                 "show-page-size-nav": true,
                 "show-total-pages": true,
                 "show-total-records": true,
-                "show-first-numbered-page": true,
-                "show-last-numbered-page": true,
                 "text-page-size": "",
                 "text-first": "«",
                 "text-last": "»",
