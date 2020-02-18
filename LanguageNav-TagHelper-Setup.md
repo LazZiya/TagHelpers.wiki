@@ -1,12 +1,12 @@
 Adds a language navigation that lists all supported cultures.
 
 ### Quick Navigation
-- [How to use](#how-to-use)
+- [Setup](#setup)
 - [Redirect to URL](#redirect-to-url)
 - [Show country flags](#show-country-flags)
 - [Set culture cookie](#set-culture-cookie)
 
-### How to use 
+### Setup
 Add `LazZiya.TagHelpers` to __viewImports.cshtml_
 ````razor
 @addTagHelper *, LazZiya.TagHelpers
