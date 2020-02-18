@@ -1,3 +1,4 @@
+### TempData Extensions
 In the backend add reference to `LazZiya.TagHelpers.Alerts` namespace, then use the alert extensions of `TempData` to send alerts from the backend to the UI.
 
 ````cs
