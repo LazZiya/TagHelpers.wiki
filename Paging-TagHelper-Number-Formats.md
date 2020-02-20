@@ -12,10 +12,6 @@ Just provide the relevant format to the taghelper. For example to use `Hex` numb
 </paging>
 ````
 
-Output:
-
-_image_
-
 Sample to use `Roman` numbers:
 ````html
 @using LazZiya.TagHelpers.Utilities
@@ -27,9 +23,7 @@ Sample to use `Roman` numbers:
 </paging>
 ````
 
-Output:
-
-_image_
+![PagingTagHelper - number formats](https://github.com/LazZiya/WebXRObjects/blob/master/Shared/Images/LazZiya.TagHelpers/paging-tag-helper-number-formats.PNG)
 
 ### Custom number format
 You may specify a custom number format by passing a string list delimited by space char, each char represents a number by order
@@ -41,10 +35,6 @@ You may specify a custom number format by passing a string list delimited by spa
 </paging>
 ````
 So, A=0, B=1, ... K=9
-
-Output:
-
-_image_
 
 ### Built-in number formats
 All available number formats with `NumberFormats` class:
