@@ -43,7 +43,7 @@ It is possible to use html content inside the alert body.
  <h3>Danger alert</h3>
  <p>This is a danger alert with html content.</p>
  <hr />
- <p class="text-light">Use your creativity to style the content as you wish.</p>
+ <p class="text-dark">Use your creativity to style the content as you wish.</p>
 </alert-danger>
 ````
 
