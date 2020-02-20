@@ -21,8 +21,11 @@ On the front end, just add the alert tag where you want to show it:
 The alert tag will not render if there is no alerts in the `TempData`. Backend alerts will be styled with reference to their types (primary, success, warning, ...etc.). Once the alert is displayed it will be removed from the `TempData` and will not render in the next request.
 
 ### Attributes
-All [front end alerts][1] attributes can be used from the backend as well. Below is un-dismissable warning alert with a header:
+All [front end alerts][1] attributes can be used from the backend as well. Additionally, it is possible to send multiple alerts from the backend, The `<alert></alert>` html tag will render all of them in order.  
+
+Below two alert are sent from the backend:
 ````cs
+TempData.Warning(""This is success alert message from c# backend!");
 TempData.Warning("This is a backend alert message", "Alert Header", false);
 ````
 
