@@ -25,8 +25,8 @@ All [front end alerts][1] attributes can be used from the backend as well. Addit
 
 Below two alert are sent from the backend:
 ````cs
-TempData.Warning(""This is success alert message from c# backend!");
-TempData.Warning("This is a backend alert message", "Alert Header", false);
+TempData.Success("This is success alert message from c# backend!");
+TempData.Warning("This is a warning alert message", "Alert Header", false);
 ````
 
 ### All backend alerts
