@@ -17,8 +17,7 @@ Add the language navigation to the __layout.cshtml_ or any other page:
 <language-nav></language-nav>
 ````
 
-Output:
-...
+![LanguageNav Default](https://github.com/LazZiya/WebXRObjects/blob/master/Shared/Images/LazZiya.TagHelpers/languagenav-taghelper-default.PNG)
 
 Basically, this is enough to create a language dropdown that is able to switch the culture and set new culture value in the url. But to save the current culture value in a cookie as well, we need two additional steps. See [Culture cookie][1] for further details.
 
@@ -43,6 +42,8 @@ E.g. if we have our cultures like: "tr-tr", "ar-sy", and "en-us" we can use flag
 <!-- enable flags in language navigation -->
 <language-nav flags="true"></language-nav>
 ````
+
+![LanguageNav with Flags](https://github.com/LazZiya/WebXRObjects/blob/master/Shared/Images/LazZiya.TagHelpers/languagenav-taghelper-with-flags.PNG)
 
 > Flags are svg files that shown with css thanks to [flag-icon-css][3].
 
