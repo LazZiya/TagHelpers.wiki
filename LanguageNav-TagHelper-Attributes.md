@@ -13,5 +13,5 @@
 
 
 [1]:https://github.com/LazZiya/TagHelpers/blob/master/LazZiya.TagHelpers/LanguageNavModels.cs#L6
-[2]:https://github.com/LazZiya/TagHelpers/wiki/LanguageNav-TagHelper-Set-Culture-Cookie
+[2]:https://github.com/LazZiya/TagHelpers/wiki/LanguageNav-TagHelper-Setup#set-culture-cookie
 [3]:https://github.com/LazZiya/TagHelpers/blob/master/LazZiya.TagHelpers/LanguageNavModels.cs#L60
