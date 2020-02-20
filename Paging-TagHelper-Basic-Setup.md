@@ -9,4 +9,4 @@ Paging taghelper requires below parameters to render the paging control:
 
 Output:
 
-_image_
+![PagingTagHelper - default](https://github.com/LazZiya/WebXRObjects/blob/master/Shared/Images/LazZiya.TagHelpers/paging-tag-helper-full.PNG)
