@@ -3,6 +3,7 @@ Adds a language navigation that lists all supported cultures.
 ### Quick Navigation
 - [Setup](#setup)
 - [Redirect to URL](#redirect-to-url)
+- [Redirect to the same page](#redirect-to-the-same-page)
 - [Show country flags](#show-country-flags)
 - [Set culture cookie](#set-culture-cookie)
 
@@ -29,6 +30,23 @@ By default language tag helper will redirect to the home page on culture change.
 ````
 
 The `culture` value must be specified as a placeholder "{0}" in the dictionary of route values, and the tag helper will take care of replacing it with the relevant culture name.
+
+### Redirect to the same page
+To redirect to the same page one of below methods can help:
+ - Get current page name (or controller/action) and pass them to the Url helper
+````html
+<language-nav redirect-to-url="@(Url.Page(ViewContext.RouteData.Values["Page"].ToString(), new { culture = "{0}" }))">
+</language-nav>
+````
+
+ - Another way is to get all route data and replace only the culture value with a place holder then recreate the url:
+````html
+@{ 
+    var routeData = ViewContext.RouteData.Values;
+    routeData["culture"] = "{0}";
+}
+<language-nav redirect-to-url="@(Url.RouteUrl(routeData))"></language-nav>
+````
 
 ### Show country flags
 If you have country specific content and not culture specific, it is recommended to use cultures that are specific to that country. 
