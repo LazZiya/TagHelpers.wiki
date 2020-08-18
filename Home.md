@@ -1,4 +1,4 @@
-> ## For a better browsing experience see new docs portal [DOCS.Ziyad.info](https://docs.ziyad.info/LazZiya.TagHelpers)
+> ## For a better browsing experience see new docs portal [DOCS.Ziyad.info](https://docs.ziyad.info)
 
 # LazZiya.TagHelpers
 
